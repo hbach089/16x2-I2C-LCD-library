@@ -1,0 +1,2 @@
+../Src/I2C.c:11:6:I2C_Init	16	static
+../Src/I2C.c:31:6:i2c_write	24	static

@@ -1,0 +1,2 @@
+../Src/Timer.c:10:6:TIM6_init	16	static
+../Src/Timer.c:26:6:delayMs	24	static

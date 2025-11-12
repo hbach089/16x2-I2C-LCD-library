@@ -1,0 +1,8 @@
+../Src/lcd_driver.c:12:6:write8bits	24	static
+../Src/lcd_driver.c:23:6:LCD_init	8	static
+../Src/lcd_driver.c:58:6:lcd_send_cmd	16	static
+../Src/lcd_driver.c:62:6:lcd_send_data	16	static
+../Src/lcd_driver.c:66:6:lcd_SendTo_Screen	24	static
+../Src/lcd_driver.c:84:6:lcd_printStr	16	static
+../Src/lcd_driver.c:90:6:lcd_LinePicker	16	static
+../Src/lcd_driver.c:98:6:lcd_clear	8	static

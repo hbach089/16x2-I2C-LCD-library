@@ -1,0 +1,3 @@
+../Src/UART.c:6:6:USART_init	24	static
+../Src/UART.c:19:9:USART_read	24	static
+../Src/UART.c:29:6:USART_write	16	static
